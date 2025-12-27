@@ -27,4 +27,4 @@ terraform apply
 
 
 ### AWS EC2 Instance
-![AWS EC2](screenshots/aws-ec2-running.png)
+![AWS EC2](screenshots/aws-ec2-instance-running.png)
