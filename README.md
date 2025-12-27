@@ -15,3 +15,14 @@
 terraform init
 terraform plan
 terraform apply
+
+## Screenshots
+
+### Terraform Apply
+![Terraform Apply](screenshots/terraform-apply.png)
+
+### Application Running on EC2
+![NodeGoat EC2](screenshots/nodegoat-ec2-browser.png)
+
+### AWS EC2 Instance
+![AWS EC2](screenshots/aws-ec2-running.png)
