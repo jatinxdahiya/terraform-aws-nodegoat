@@ -15,6 +15,7 @@
 terraform init
 terraform plan
 terraform apply
+```
 
 ## Screenshots
 
