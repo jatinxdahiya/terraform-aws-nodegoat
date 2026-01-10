@@ -62,6 +62,7 @@ the NodeGoat application manually or via Jenkins CI/CD pipelines.
 
 ## Repository Structure
 
+```bash 
 .
 ├── main.tf
 ├── variables.tf
@@ -73,6 +74,7 @@ the NodeGoat application manually or via Jenkins CI/CD pipelines.
 │   ├── NodeGoat_EC2.png
 │   └── AWS_EC2.png
 └── README.md
+```
 
 ---
 
